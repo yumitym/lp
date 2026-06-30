@@ -1,0 +1,20 @@
+{
+  "name": "venus-spa",
+  "version": "1.0.0",
+  "description": "Venus Spa Lisboa - Massage Therapy Landing Page",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "keywords": [
+    "venus",
+    "spa",
+    "lisboa",
+    "massage"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}

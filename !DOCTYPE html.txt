@@ -195,5 +195,13 @@
   <a href="https://wa.me/351930487992?text=Hello!%20I%27d%20like%20to%20book%20a%20massage.">Book on WhatsApp →</a>
 </div>
 
+<!-- Vercel Web Analytics -->
+<script>
+  window.va = window.va || function () { 
+    (window.vaq = window.vaq || []).push(arguments); 
+  };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
 </body>
 </html>
